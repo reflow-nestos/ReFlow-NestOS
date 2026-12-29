@@ -14,15 +14,11 @@ negócio na instalação e depois pedir as coisas em português, do seu jeito.
 
 ### No Claude Code (plugin)
 
-Quando o repositório estiver acessível para você, abra o Claude Code em
-qualquer pasta e rode:
+Abra o Claude Code em qualquer pasta e rode:
 
 ```
 /plugin install reflow-nestos --marketplace reflow-nestos/ReFlow-NestOS
 ```
-
-> Nesta fase o repositório ainda é privado e está em teste. Se o comando não
-> encontrar o plugin, use a instalação por pasta abaixo, que funciona igual.
 
 Depois, crie uma pasta com o nome do seu negócio, abra o Claude Code dentro
 dela e chame a instalação:
@@ -33,11 +29,14 @@ dela e chame a instalação:
 
 ### Por clone ou zip (Codex e outros agentes)
 
-1. Baixe ou clone este repositório e descompacte onde você guarda seus projetos.
-2. Abra a pasta no seu agente (Codex, Claude Code ou outro que leia arquivos).
-3. Peça: "leia e siga o arquivo skills/instalar/SKILL.md".
+Cole este prompt no seu agente:
 
-O agente monta a estrutura na pasta do seu negócio e conduz a entrevista.
+```
+Clone o repositório https://github.com/reflow-nestos/ReFlow-NestOS.git, leia o README e o AGENTS.md e instale o ReFlow-NestOS seguindo as instruções do próprio repositório.
+```
+
+O agente clona o repositório, cria uma pasta nova para o seu negócio
+(separada da pasta clonada) e conduz a entrevista de instalação.
 
 ## A entrevista de instalação
 

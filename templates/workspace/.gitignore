@@ -1,0 +1,40 @@
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+*credentials*.json
+*service-account*.json
+secrets.json
+.npmrc
+.netrc
+.origem
+
+# Configuração local do agente
+.claude/settings.local.json
+.claude/projects/
+.claude/sessions/
+.agents/
+
+# Dependências e caches
+node_modules/
+__pycache__/
+.venv/
+dist/
+build/
+*.log
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dados brutos e de terceiros
+dados/*
+!dados/.gitkeep
+saidas/prospeccao/
+*.sqlite
+*.sqlite3

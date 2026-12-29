@@ -13,9 +13,9 @@ A pasta atual (para ver se já existe estrutura) e `templates/workspace/` deste 
 
 ## Passo a passo
 1. Confira a pasta atual. Se já existir `_contexto/` preenchido, pergunte se o dono quer complementar o que falta ou recomeçar do zero; nunca sobrescreva conteúdo dele sem essa resposta.
-2. Copie o esqueleto de `templates/workspace/` para a pasta do negócio sem substituir arquivo existente: `_contexto/`, `_memoria/`, `clientes/`, `conteudo/`, `saidas/`, `dados/` e o `.gitignore`.
-3. Conduza a entrevista em tom de conversa, uma pergunta de cada vez, esperando a resposta. Não despeje a lista inteira de uma vez.
-4. Pergunta 1 — formato da operação: você toca tudo sozinho, atende clientes como freelancer, tem uma equipe pequena que entrega para vários clientes, ou é uma empresa com setores? A resposta escolhe o modelo em `templates/perfis/`.
+2. A pasta do negócio é uma pasta NOVA, fora e separada da pasta clonada deste repositório — nunca instale dentro do clone. Se o dono não disser o nome, crie `meu-negocio/` ao lado do clone e avise onde ficou. Copie o esqueleto de `templates/workspace/` para lá sem substituir arquivo existente: `_contexto/`, `_memoria/`, `clientes/`, `conteudo/`, `saidas/`, `dados/` e o `.gitignore`, mais o `AGENTS.md` e o `CLAUDE.md` da raiz deste repositório.
+3. Conduza a entrevista em tom de conversa, uma pergunta de cada vez, esperando a resposta. Não despeje a lista inteira de uma vez. Não chame o dono por nenhum nome que ele não tenha dito nesta conversa.
+4. Pergunta 1 — formato da operação. Pergunte exatamente assim, com as opções numeradas, para a pessoa só responder o número: "Como é o formato da sua operação? 1) Toco tudo sozinho 2) Atendo clientes como freelancer 3) Tenho uma equipe pequena que entrega para vários clientes 4) É uma empresa com setores". A resposta escolhe o modelo em `templates/perfis/`.
 5. Pergunta 2 — o negócio em uma frase: se um vizinho perguntasse o que você faz, como você responderia?
 6. Pergunta 3 — quem paga: descreva o cliente de verdade, quem hoje compra de você, sem personagem inventado.
 7. Pergunta 4 — equipe: é só você ou tem mais gente? Se tem, quem faz o quê?

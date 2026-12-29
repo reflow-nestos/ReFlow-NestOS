@@ -1,9 +1,11 @@
 # ReFlow-NestOS — regras da casa
 
 Este arquivo é o cérebro portátil do sistema: vale para qualquer agente que
-abrir esta pasta. Se `_contexto/empresa.md` ainda tiver o marcador
-`NAO CONFIGURADO`, a instalação não foi feita: ofereça rodar a skill
-`instalar` antes de qualquer outra coisa.
+abrir esta pasta. Se `_contexto/empresa.md` não existir ou ainda tiver o
+marcador `NAO CONFIGURADO`, a instalação não foi feita: rode a skill
+`instalar` (em `skills/instalar/SKILL.md`) antes de qualquer outra coisa.
+A instalação cria uma pasta nova do negócio, separada da pasta clonada
+deste repositório — nunca dentro do clone.
 
 ## Começo de toda conversa
 
