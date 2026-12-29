@@ -1,0 +1,20 @@
+{
+  "name": "reflow-nestos",
+  "displayName": "ReFlow-NestOS",
+  "version": "0.1.0",
+  "description": "Sistema operacional do seu negócio para agentes de IA, em português: memória da empresa, identidade visual e 24 skills de conteúdo, anúncios, prospecção e rotina.",
+  "author": {
+    "name": "ReFlow-NestOS"
+  },
+  "homepage": "https://github.com/reflow-nestos/ReFlow-NestOS",
+  "repository": "https://github.com/reflow-nestos/ReFlow-NestOS",
+  "keywords": [
+    "agente-de-ia",
+    "negocio",
+    "marketing",
+    "skills",
+    "pt-br",
+    "brasil"
+  ],
+  "skills": "./skills/"
+}
